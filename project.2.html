@@ -382,7 +382,17 @@
       .section-grid, .small-grid { grid-template-columns: 1fr; }
     }
   </style>
-</head>
+<style>
+.bili-lazy{position:relative;display:block;width:100%;aspect-ratio:16/9;overflow:hidden;background:#08131b;color:#e7f1f2;isolation:isolate}
+.bili-lazy__start{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;width:100%;height:100%;padding:16px;border:0;background:linear-gradient(135deg,#102e43,#08131b);color:#e7f1f2;font:inherit;text-align:center;cursor:pointer}
+.bili-lazy__start:hover,.bili-lazy__start:focus-visible{background:linear-gradient(135deg,#17445a,#0b1b27);outline:2px solid #8fcbd1;outline-offset:-4px}
+.bili-lazy__play{display:grid;place-items:center;width:52px;height:52px;border:1px solid #8fcbd1;border-radius:50%;font-size:22px;color:#a9dce1}
+.bili-lazy__label{font-size:14px;font-weight:700}
+.bili-lazy__hint{font-size:11px;opacity:.72}
+.bili-lazy iframe{position:absolute;inset:0;display:block;width:100%;height:100%;border:0;background:#08131b}
+.bili-lazy__external{position:absolute;top:8px;right:8px;z-index:3;padding:5px 8px;background:#0b1b27d9;color:#fff!important;border:1px solid #ffffff33;border-radius:4px;font-size:11px;text-decoration:none!important}
+.video-frame>.bili-lazy{height:100%;aspect-ratio:auto}
+</style></head>
 <body>
   <div class="container nav-wrap">
     <nav class="nav">
@@ -541,9 +551,7 @@
           </article>
           <article class="media-card">
             <h3 class="block-title">试玩视频</h3>
-            <video controls width="100%" style="border-radius:16px;">
-             <source src="演示视频.mp4" type="video/mp4">
-            </video>
+            <div class="bili-lazy" data-bvid="BV18AZtBMEeD" data-title="Dots on Trips"><button type="button" class="bili-lazy__start" aria-label="加载并播放：Dots on Trips"><span class="bili-lazy__play" aria-hidden="true">▶</span><span class="bili-lazy__label">点击播放</span><span class="bili-lazy__hint">哔哩哔哩 · 点击后加载播放器</span></button><a class="bili-lazy__external" href="https://www.bilibili.com/video/BV18AZtBMEeD/" target="_blank" rel="noopener noreferrer">B站打开 ↗</a></div>
           </article>
         </div>
       </section>
@@ -671,5 +679,24 @@
 
     sections.forEach(section => observer.observe(section));
   </script>
-</body>
+<script>
+document.querySelectorAll('.bili-lazy[data-bvid]').forEach(box=>{
+  const button=box.querySelector('.bili-lazy__start');
+  if(!button)return;
+  button.addEventListener('click',()=>{
+    const params=new URLSearchParams({bvid:box.dataset.bvid,autoplay:'1',danmaku:'0'});
+    if(box.dataset.muted==='1')params.set('muted','1');
+    const iframe=document.createElement('iframe');
+    iframe.src='https://player.bilibili.com/player.html?'+params.toString();
+    iframe.title=box.dataset.title||'Bilibili video player';
+    iframe.loading='lazy';
+    iframe.allow='autoplay; fullscreen; picture-in-picture; encrypted-media';
+    iframe.setAttribute('allowfullscreen','');
+    iframe.setAttribute('scrolling','no');
+    iframe.setAttribute('frameborder','0');
+    box.appendChild(iframe);
+    button.remove();
+  });
+});
+</script></body>
 </html>
