@@ -106,7 +106,7 @@ function leave(){
  body.scrollTop=prev.top
 }
 modal.addEventListener('cancel',event=>{event.preventDefault();leave()});
-modal.addEventListener('close',()=>{body.replaceChildren();opener?.focus({preventScroll:true})});
+modal.addEventListener('close',()=>{if(modal.open)return;body.replaceChildren();opener?.focus({preventScroll:true})});
 modal.addEventListener('click',e=>{
  if(e.target===modal){
   const r=modal.getBoundingClientRect();
@@ -115,9 +115,9 @@ modal.addEventListener('click',e=>{
 });
 $('#close').onclick=leave;
 const moments=[
- {start:0, title:'镜头表现', note:'优化机位与构图，增强画面代入感。'},
- {start:7, title:'角色表演', note:'细化表情与微动作，提升表演生动性。'},
- {start:15, title:'动作调整', note:'优化角色姿态与朝向，强化角色魅力。'}
+ {start:0, title:'镜头表现', note:'从侧面转到对话者的视角，让观众正面迎上她的目光。'},
+ {start:7, title:'角色表演', note:'调整眨眼和抬眼的时机，让角色先垂眸，再看向对方。'},
+ {start:15, title:'动作调整', note:'调整两人的身体朝向，稍移掩嘴的手，让观众看清她的笑容。'}
 ];
 function film(id){
  const compare=id==='tuning';
