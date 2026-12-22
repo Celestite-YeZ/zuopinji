@@ -170,7 +170,7 @@ document.addEventListener('click',event=>{
  if(d.bv)bili(d.bv,d.title);
  if(d.gallery)gallery(d.gallery);
  if(d.zoom)popup('zoom',btn.querySelector('img').alt,'<img src="'+d.zoom+'" alt="'+btn.querySelector('img').alt+'">');
- if('contact'in d)popup('contact','联系蓝兰','<p>剧情演出设计　·　游戏文案策划</p><a href="mailto:'+email+'">'+email+' ↗</a><div><button data-copy>复制邮箱</button><a href="assets/resume.pdf?v=8" download="蓝兰_剧情演出与游戏文案_综合简历.pdf">下载简历 ↓</a></div>');
+ if('contact'in d)popup('contact','联系蓝兰','<p>剧情演出设计　·　游戏文案策划</p><a href="mailto:'+email+'">'+email+' ↗</a><div><button data-copy>复制邮箱</button><a href="assets/resume.pdf?v=9" download="蓝兰_剧情演出与游戏文案_综合简历.pdf">下载简历 ↓</a></div>');
  if('copy'in d)copyAddress(btn)
 });
 async function copyAddress(btn){
