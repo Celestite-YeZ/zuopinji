@@ -10,7 +10,7 @@
 <link rel="preload" href="assets/sails.webp" as="image">
 <link rel="stylesheet" href="style.css?v=7">
 <script defer src="writing.js"></script>
-<script defer src="app.js?v=7"></script>
+<script defer src="app.js?v=8"></script>
 </head>
 <body id="top">
 <a class="skip" href="#cinema">跳到作品</a>
@@ -18,7 +18,7 @@
  <div class="wrap bar">
   <a class="brand" href="#top" aria-label="蓝兰 作品集首页"><img src="assets/eye.svg" width="43" height="36" alt=""><span>SELECTED WORKS　 /　 2026</span></a>
   <nav aria-label="作品分类"><a href="#cinema" aria-current="location">剧情演出</a><a href="#writing">文案选读</a><a href="#games">游戏原型</a><a href="#other">更多创作</a></nav>
-  <div class="actions"><a href="assets/resume.pdf" target="_blank" rel="noopener">简历 <span aria-hidden="true">↗</span></a><button data-contact><svg width="21" height="17" viewBox="0 0 22 16" aria-hidden="true"><path d="M1 1H21V15H1ZM1 1L11 9 21 1" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>联系</button></div>
+  <div class="actions"><a href="assets/resume.pdf?v=8" target="_blank" rel="noopener">简历 <span aria-hidden="true">↗</span></a><button data-contact><svg width="21" height="17" viewBox="0 0 22 16" aria-hidden="true"><path d="M1 1H21V15H1ZM1 1L11 9 21 1" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>联系</button></div>
  </div>
 </header>
 <main>
@@ -43,13 +43,13 @@
  </button>
  <h3 class="byline">演出节选 <b>✦</b> <i>Selected Scenes</i></h3>
  <div class="scenes">
-  <button type="button" data-video="gaze" aria-haspopup="dialog" aria-label="播放《深渊回望》" aria-describedby="info-gaze">
+  <button type="button" data-video="gaze" aria-haspopup="dialog" aria-label="播放《来自深渊》" aria-describedby="info-gaze">
    <span class="thumb"><img src="assets/gaze.webp" alt="烛火映出藏在暗处的双眼"><span class="playline"><span class="play"></span><time>01:27</time></span></span>
-   <strong><span class="scene-index" aria-hidden="true">01</span>深渊回望</strong>
+   <strong><span class="scene-index" aria-hidden="true">01</span>来自深渊</strong>
    <span class="scene-info" id="info-gaze">
-    <span class="scene-line scene-role"><b>个人职责</b><span class="scene-tags"><span>独立演出设计</span><span>分镜构思</span><span>引擎内制作</span></span></span>
+    <span class="scene-line scene-role"><b>个人职责</b><span class="scene-tags"><span>独立演出设计</span><span>分镜构思</span></span></span>
     <span class="scene-line scene-style"><b>演出特点</b><span class="scene-tags"><span>悬疑氛围</span><span>主观视角</span><span>非人感</span></span></span>
-    <span class="scene-copy">仅凭三句剧本独立完成约 2–3 分钟演出。借一次眨眼，让玩家从窥视者变成被窥视者。</span>
+    <span class="scene-copy">仅凭三句剧本、无既定分镜，独立完成约 2–3 分钟演出。通过动作和表情设计，塑造角色的危险感与非人感。</span>
    </span>
   </button>
   <button type="button" data-video="error" aria-haspopup="dialog" aria-label="播放《错误选项》" aria-describedby="info-error">
@@ -58,7 +58,7 @@
    <span class="scene-info" id="info-error">
     <span class="scene-line scene-role"><b>个人职责</b><span class="scene-tags"><span>独立演出设计</span><span>交互反馈设计</span></span></span>
     <span class="scene-line scene-style"><b>演出特点</b><span class="scene-tags"><span>情绪爆发</span><span>故障美学</span></span></span>
-    <span class="scene-copy">玩家选错后，AI 的红色怒脸骤然占满画面。画面干扰与警报声层层叠加，表现 AI 的情绪失控。</span>
+    <span class="scene-copy">结合 AI 角色的屏幕表情、故障效果与警报提示，表现角色情绪逐步失控的过程，突出场景中的危机感与紧迫感。</span>
    </span>
   </button>
   <button type="button" data-video="people" aria-haspopup="dialog" aria-label="播放《多人对白》" aria-describedby="info-people">
@@ -67,7 +67,7 @@
    <span class="scene-info" id="info-people">
     <span class="scene-line scene-role"><b>个人职责</b><span class="scene-tags"><span>镜头编排</span><span>多人调度</span></span></span>
     <span class="scene-line scene-style"><b>演出特点</b><span class="scene-tags"><span>番剧式文戏</span><span>群像互动</span></span></span>
-    <span class="scene-copy">操作台前的角色转身发问，焦点随她的视线移向身后的同伴，在同一镜头里呈现众人的反应。</span>
+    <span class="scene-copy">利用前后景构图、角色转身与视线引导，自然转换多人对白中的叙事焦点，兼顾空间关系与人物互动。</span>
    </span>
   </button>
   <button type="button" data-video="sails-cut" aria-haspopup="dialog" aria-label="播放《破雾扬帆》" aria-describedby="info-sails-cut">
@@ -76,7 +76,7 @@
    <span class="scene-info" id="info-sails-cut">
     <span class="scene-line scene-role"><b>个人职责</b><span class="scene-tags"><span>大场面设计</span><span>运镜设计</span><span>多人调度</span></span></span>
     <span class="scene-line scene-style"><b>演出特点</b><span class="scene-tags"><span>史诗感</span><span>电影化演出</span></span></span>
-    <span class="scene-copy">从甲板上的人物群像切到迎风鼓起的船帆，再以大幅度运镜穿过浓雾，展现整支船队启航的气势。</span>
+    <span class="scene-copy">通过大尺度运镜、人物群像与远近景别的转换，将叙事视角由甲板上的个体延伸至整支船队，营造恢弘的启航场面。</span>
    </span>
   </button>
   <button type="button" data-video="console" aria-haspopup="dialog" aria-label="播放《访问受限》" aria-describedby="info-console">
@@ -85,7 +85,7 @@
    <span class="scene-info" id="info-console">
     <span class="scene-line scene-role"><b>个人职责</b><span class="scene-tags"><span>单人演出制作</span><span>镜头编排</span></span></span>
     <span class="scene-line scene-style"><b>演出特点</b><span class="scene-tags"><span>紧迫感</span><span>细节表演</span></span></span>
-    <span class="scene-copy">屏幕亮起红色警告。交替切入敲击的指尖与镜片后的眼神，让一次次尝试显得愈发急切。</span>
+    <span class="scene-copy">通过手部操作、眼神特写与屏幕反馈的交替呈现，以局部表演和镜头节奏强化单人场景中的紧迫感。</span>
    </span>
   </button>
   <button type="button" data-video="tuning" aria-haspopup="dialog" aria-label="播放《演出调优》" aria-describedby="info-tuning">
@@ -94,7 +94,7 @@
    <span class="scene-info" id="info-tuning">
     <span class="scene-line scene-role"><b>个人职责</b><span class="scene-tags"><span>镜头调优</span><span>表情精修</span><span>动作调整</span></span></span>
     <span class="scene-line scene-style"><b>演出特点</b><span class="scene-tags"><span>情绪传达</span><span>角色表现力</span></span></span>
-    <span class="scene-copy">调整对话机位和抬眼时机，让两人的目光相接。稍稍移开掩嘴的手，角色的笑意便清晰可见。</span>
+    <span class="scene-copy">针对既有演出的镜头机位、角色表情及肢体动作进行精细化调整，增强画面代入感与角色表现力。</span>
    </span>
   </button>
  </div>
